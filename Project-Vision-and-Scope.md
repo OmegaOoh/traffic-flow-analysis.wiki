@@ -5,7 +5,10 @@ Our product aims to help commuters predict the data of traffic flow and number o
 
 
 # Project Overview
-Using images of vehicles on the road to analyze the relation between vehicle count per type, traffic flow, time, day of week, and weather. A pre-trained model was used to count the number of vehicles by type on the road, along with other metrics to predict patterns of road usage by time, day, and weather. This project aims to predict road usage at one part of Ngamwongwan Road, which runs passed Kasetsart University. 
+Using images of vehicles on the road to analyze the relation between vehicle count per type, traffic flow, time, day of week, and weather. A pre-trained model was used to count the number of vehicles by type on the road, along with other metrics to predict patterns of road usage by time, day, and weather. This project aims to predict road usage at one part of Ngamwongwan Road, which runs passed Kasetsart University.
+The prediction of the data will be done using Gated Recurrent Units, Recurrent Neural Network model. 
+
+The web application will consist of Rust Rocket as a web server framework and Vue.js as frontend frame work.
 
 # Primary data source(s)
 - Using a Camera to collect pictures of cars in the street (using the pre-trained model to classify and count the number of cars on the street at a specific time)
@@ -21,15 +24,21 @@ Using images of vehicles on the road to analyze the relation between vehicle cou
 ### API to be provided to users
 - Predict Number of vehicles on the road at specific periods
 - Predict the Number of each type of vehicle on the road at a specific period
-- Traffic flow at specific time (Future) base on number of car and weather forecast
+- Traffic flow at specific time (Future) based on number of cars and weather forecast
 - Predict traffic flow from the number of vehicles (each type) on the road
-- Description of data use for model training (Flow, Weather, Vehicle Count)
+- Descriptive Statistic of data used for model training (Flow, Weather, Vehicle Count)
 
 ### Web UI
 - Simple Chart to visualize data
+    - Line Chart for Traffic Flow and Vehicle Counts over the time
+    - Pie Chart show number of datapoint on each weather condition
 - Form to try with Prediction API
 
 
 ## Optional Features for Staged Releases
 - Prediction for 5 hours after the current time (default on the site)
 - Integrated Weather Forecast (Using API to obtain the data)
+
+# Known Constraint
+- Data is collected over short periods, which may also have noise, and missing data.
+- The prediction model will train not to take the day of week into account, which may add inaccuracy to the result.
