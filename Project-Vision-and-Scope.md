@@ -8,10 +8,13 @@ Our product aims to help commuters predict the data of traffic flow and number o
 Using images of vehicles on the road to analyze the relation between vehicle count per type, traffic flow, time, day of week, and weather. A pre-trained model was used to count the number of vehicles by type on the road, along with other metrics to predict patterns of road usage by time, day, and weather. This project aims to predict road usage at one part of Ngamwongwan Road, which runs passed Kasetsart University.
 The prediction of the data will be done using Gated Recurrent Units, Recurrent Neural Network model. 
 
-The web application will consist of Rust Rocket as a web server framework and Vue.js as frontend frame work.
+# Tools and Framework
+- Rust Rocket as a web server providing API 
+- Vue.js as a frontend framework
+- Pytorch for training prediction model
 
 # Primary data source(s)
-- Using a Camera to collect pictures of cars in the street (using the pre-trained model to classify and count the number of cars on the street at a specific time)
+- Using a Camera to collect pictures of cars in the street every 30 minutes interval for 3 weeks (using the pre-trained model to classify and count the number of vehicles on the street at a specific time)
     - Pre-trained model used to classified: [COCOv34](https://universe.roboflow.com/microsoft/coco)
 
 # Secondary data source(s)
@@ -33,7 +36,6 @@ The web application will consist of Rust Rocket as a web server framework and Vu
     - Line Chart for Traffic Flow and Vehicle Counts over the time
     - Pie Chart show number of datapoint on each weather condition
 - Form to try with Prediction API
-
 
 ## Optional Features for Staged Releases
 - Prediction for 5 hours after the current time (default on the site)
