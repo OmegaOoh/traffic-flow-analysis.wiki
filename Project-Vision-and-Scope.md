@@ -1,0 +1,35 @@
+# Project Vision
+The commuters of Ngamwongwan Road who want to commute in the area soon and want to know how weather affects the traffic conditions. 
+
+Our product aims to help commuters predict the data of traffic flow and number of vehicles in a small section of the road, which will help commuters decide whether or not they need to change their plan or not.
+
+
+# Project Overview
+Using images of vehicles on the road to analyze the relation between vehicle count per type, traffic flow, time, day of week, and weather. A pre-trained model was used to count the number of vehicles by type on the road, along with other metrics to predict patterns of road usage by time, day, and weather. This project aims to predict road usage at one part of Ngamwongwan Road, which runs passed Kasetsart University. 
+
+# Primary data source(s)
+- Using a Camera to collect pictures of cars in the street (using the pre-trained model to classify and count the number of cars on the street at a specific time)
+    - Pre-trained model used to classified: [COCOv34](https://universe.roboflow.com/microsoft/coco)
+
+# Secondary data source(s)
+- [Traffic Flow API by TomTom](https://developer.tomtom.com/traffic-api/documentation/product-information/introduction)
+- [Weather API by OpenWeather](https://openweathermap.org/api)
+
+# Project Scope
+
+## Main features
+### API to be provided to users
+- Predict Number of vehicles on the road at specific periods
+- Predict the Number of each type of vehicle on the road at a specific period
+- Traffic flow at specific time (Future) base on number of car and weather forecast
+- Predict traffic flow from the number of vehicles (each type) on the road
+- Description of data use for model training (Flow, Weather, Vehicle Count)
+
+### Web UI
+- Simple Chart to visualize data
+- Form to try with Prediction API
+
+
+## Optional Features for Staged Releases
+- Prediction for 5 hours after the current time (default on the site)
+- Integrated Weather Forecast (Using API to obtain the data)
