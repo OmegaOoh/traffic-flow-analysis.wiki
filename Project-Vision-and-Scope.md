@@ -20,6 +20,7 @@ The prediction of the data will be done using Gated Recurrent Units, Recurrent N
 # Secondary data source(s)
 - Collect traffic flow data [Traffic Flow API by TomTom](https://developer.tomtom.com/traffic-api/documentation/product-information/introduction).
 - Collect weather condition [Weather API by OpenWeather](https://openweathermap.org/api)
+
 Both data are collected within 1 minute after the image got captured and processed from the same location as the location that image got captured.
 
 # Project Scope
