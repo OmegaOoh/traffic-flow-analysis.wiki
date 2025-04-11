@@ -42,3 +42,4 @@ The web application will consist of Rust Rocket as a web server framework and Vu
 # Known Constraint
 - Data is collected over short periods, which may also have noise, and missing data.
 - The prediction model will train not to take the day of week into account, which may add inaccuracy to the result.
+- Data are collected from just 50 meters portion of Ngamwongwan road therefore, data may be unable to represent the whole road situation.
