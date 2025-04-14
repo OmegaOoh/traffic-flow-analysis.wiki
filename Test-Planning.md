@@ -26,6 +26,8 @@ To find and identify functional error and integration problems in the implementa
 ## Web UI
 ### Home Page
 - Users view the line chart to see traffic flow and vehicle counts over time.
+  - [UI_HomePage_01](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ?tab=t.ync6ulqhtrmw) - Verify Vehicle Count Line Chart
+  - [UI_HomePage_02](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ?tab=t.yzt905nvb073) - Verify Traffic Flow Line Chart
 - Users view the pie chart to see the distribution of different weather conditions
 ### Explores Page
 - Users select time in the exploration form.
