@@ -29,6 +29,7 @@ To find and identify functional error and integration problems in the implementa
   - [UI_HomePage_01](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ?tab=t.ync6ulqhtrmw) - Verify Vehicle Count Line Chart
   - [UI_HomePage_02](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ?tab=t.yzt905nvb073) - Verify Traffic Flow Line Chart
 - Users view the pie chart to see the distribution of different weather conditions
+  - [UI_HomePage_03](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ?tab=t.lc6d4c32mukb) - Verify Weather Condition Pie Chart
 ### Explores Page
 - Users select time in the exploration form.
 - Users select the weather condition in the exploration form.
@@ -42,8 +43,5 @@ To find and identify functional error and integration problems in the implementa
 - Frontend request `/count/<vehicle_type>` endpoint when users submit the exploration form to predict vehicle count with a type specified.
 - Frontend request `/flow` endpoint when users submit the exploration form to predict traffic flow.
 - Frontend request `/density` endpoint when users submit the exploration form to predict the density of the traffic.
-
-# Test Case
-- 
 
 
