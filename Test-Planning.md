@@ -47,8 +47,25 @@ To find and identify functional error and integration problems in the implementa
 
 ## API Calls
 - `/count`
+   - All Attributes Valid
+   - Invalid Weather
+   - Invalid Time
+   - Use `GET` method
 - `/count/<vehicle_type>`
+   - All Attributes Valid
+   - Invalid Weather
+   - Invalid Time
+   - Invlid VehicleType
+   - Use `GET` method
 - `/density`
+   - All Attributes Valid
+   - Invalid Weather
+   - Invalid Time
+   - Use `GET` method
 - `/flow`
+   - All Attributes Valid
+   - Invalid Weather
+   - Invalid Time
+   - Use `GET` method
 
 
