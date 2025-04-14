@@ -38,6 +38,8 @@ To find and identify functional error and integration problems in the implementa
   - [UI_ExplorePage_03](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ?tab=t.s47pd9aj35w) - Verify that the selectable weather conditions are correct
   - [UI_ExplorePage_04](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ?tab=t.s2w5tkfoe6se) - Verify that the Weather shown on the card changes when the user chooses it from the combobox
 - Users select the vehicle type in the exploration form.
+  - [UI_ExplorePage_05](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.1eirmbd4pa06) - Verify that the selectable vehicle types are correct
+  - [UI_ExplorePage_06](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.z4ut8ql9rve7) - Verify that the vehicle type shown on the card changes when the user chooses it from the combobox
 - Users submit the exploration form to get prediction results.
 - Users observe the prediction result displayed on the card after submitting the form. 
 
