@@ -30,10 +30,14 @@ To find and identify functional error and integration problems in the implementa
   - [UI_HomePage_02](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ?tab=t.yzt905nvb073) - Verify Traffic Flow Line Chart
 - Users view the pie chart to see the distribution of different weather conditions
   - [UI_HomePage_03](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ?tab=t.lc6d4c32mukb) - Verify Weather Condition Pie Chart
-### Explores Page
-- Users select time in the exploration form.
+### Explore Page
+- Users select the time in the exploration form.
+  - [UI_ExplorePage_01](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ?tab=t.unrw7jgrtr7i) - Verify that the selectable times are correct
+  - [UI_ExplorePage_02](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/tab=t.lc6d4c32mukb) - Verify that the Time shown on the card changes when the user chooses it from the combobox
 - Users select the weather condition in the exploration form.
-- Users select vehicle type in the exploration form.
+  - [UI_ExplorePage_03](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ?tab=t.s47pd9aj35w) - Verify that the selectable weather conditions are correct
+  - [UI_ExplorePage_04](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ?tab=t.s2w5tkfoe6se) - Verify that the Weather shown on the card changes when the user chooses it from the combobox
+- Users select the vehicle type in the exploration form.
 - Users submit the exploration form to get prediction results.
 - Users observe the prediction result displayed on the card after submitting the form. 
 
