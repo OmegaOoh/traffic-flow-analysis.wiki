@@ -46,23 +46,23 @@ To find and identify functional error and integration problems in the implementa
   - [UI_ExplorePage_08](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.fibydgff65za) - Verify that the result from the backend is displayed on the card after submitting the form
 
 ## API Calls
-- `/count`
+- request `/count` endpoint
    - All Attributes Valid
    - Invalid Weather
    - Invalid Time
    - Use `GET` method
-- `/count/<vehicle_type>`
+- request `/count/<vehicle_type>` endpoint
    - All Attributes Valid
    - Invalid Weather
    - Invalid Time
    - Invlid VehicleType
    - Use `GET` method
-- `/density`
+- request `/density` endpoint
    - All Attributes Valid
    - Invalid Weather
    - Invalid Time
    - Use `GET` method
-- `/flow`
+- request `/flow` endpoint
    - All Attributes Valid
    - Invalid Weather
    - Invalid Time
