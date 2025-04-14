@@ -31,7 +31,7 @@ To find and identify functional error and integration problems in the implementa
 - Users select time in the exploration form.
 - Users select the weather condition in the exploration form.
 - Users select vehicle type in the exploration form.
-- Users submit the exploration form the get prediction results.
+- Users submit the exploration form to get prediction results.
 - Users observe the prediction result displayed on the card after submitting the form. 
 
 ## Frontend interactions with API endpoint
