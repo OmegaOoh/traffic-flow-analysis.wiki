@@ -52,20 +52,11 @@ To find and identify functional error and integration problems in the implementa
    - [API_Count_03](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.xglv9bbrspij) - Invalid Weather
    - [API_Count_04](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.43vcnnd4fckx) - Use `GET` method
 - request `/count/<vehicle_type>` endpoint
-   - [API_Count_05](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.r147h68bb2uj) - All Attributes Valid
-   - [API_Count_06](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.9zwq59ossp0e) - Invalid Time
-   - [API_Count_07](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.evd5xbqkqkme) - Invalid Weather
-   - [API_Count_08](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.y76ndprkooqq) - Invalid VehicleType
-   - [API_Count_09](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.ck86ne5wivsi) - Use `GET` method
+   - [API_Count_05](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.r147h68bb2uj) - All Attributes Validr
+   - [API_Count_06](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.y76ndprkooqq) - Invalid VehicleType
 - request `/density` endpoint
-   - All Attributes Valid
-   - Invalid Weather
-   - Invalid Time
-   - Use `GET` method
+   - [API_Density_01](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.mmwwllw2m6z4) - All Attributes Valid
 - request `/flow` endpoint
-   - All Attributes Valid
-   - Invalid Weather
-   - Invalid Time
-   - Use `GET` method
+   - [API_Flow_01](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.z2x25xrmvm35) - All Attributes Valid
 
 
