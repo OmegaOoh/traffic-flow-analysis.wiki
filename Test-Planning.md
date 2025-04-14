@@ -9,21 +9,37 @@ To find and identify functional error and integration problems in the implementa
 - `/desc/*` Obtain the data from the database and process for descriptive statistics: tests for return data structure. 
 
 ## Web UI:
-- Verify that the Chart visualization is rendered and correctly fetches the data.
-- Verify that all choices for API exploration form are correct
+- Verify that the Chart visualization is rendered and that the data is correctly fetched.
+- Verify that all choices for the API exploration form are correct
     - Option for vehicle type
     - Option for time
     - Option for Weather Condition
-- Verify that frontend can call Backend server correctly 
+- Verify that the frontend can call the Backend server correctly 
 
 ## Frontend Pre-processing Logic:
-- Verify that frontend can generate time option correctly
-- Verify that frontend can generate color for chart without duplication and with correct number of colors
-- Verify that frontend can format time from option to RFC3339 format with GMT + 7
+- Verify that the frontend can generate the time option correctly
+- Verify that the frontend can generate color for the chart without duplication and with the correct number of colors
+- Verify that the frontend can format time from the option to the RFC3339 format with GMT + 7
 
 
 # Test Scenarios
-- 
+## Web UI
+### Home Page
+- Users view the line chart to see traffic flow and vehicle counts over time.
+- Users view the pie chart to see the distribution of different weather conditions
+### Explores Page
+- Users select time in the exploration form.
+- Users select the weather condition in the exploration form.
+- Users select vehicle type in the exploration form.
+- Users submit the exploration form the get prediction results.
+- Users observe the prediction result displayed on the card after submitting the form. 
+
+## Frontend interactions with API endpoint
+- Frontend request `/desc/*` endpoint only when users first open (or refresh) the site.
+- Frontend request `/count` endpoint when users submit the exploration form to predict vehicle count without a specific type.
+- Frontend request `/count/<vehicle_type>` endpoint when users submit the exploration form to predict vehicle count with a type specified.
+- Frontend request `/flow` endpoint when users submit the exploration form to predict traffic flow.
+- Frontend request `/density` endpoint when users submit the exploration form to predict the density of the traffic.
 
 # Test Case
 - 
