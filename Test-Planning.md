@@ -41,13 +41,14 @@ To find and identify functional error and integration problems in the implementa
   - [UI_ExplorePage_05](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.1eirmbd4pa06) - Verify that the selectable vehicle types are correct
   - [UI_ExplorePage_06](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.z4ut8ql9rve7) - Verify that the vehicle type shown on the card changes when the user chooses it from the combobox
 - Users submit the exploration form to get prediction results.
+  - [UI_ExplorePage_07](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.b00o1x6pz12j) - Verify that the API endpoint is properly configured when the user submits the  exploration form
 - Users observe the prediction result displayed on the card after submitting the form. 
+  - [UI_ExplorePage_08](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.fibydgff65za) - Verify that the result from the backend is displayed on the card after submitting the form
 
-## Frontend interactions with API endpoint
-- Frontend request `/desc/*` endpoint only when users first open (or refresh) the site.
-- Frontend request `/count` endpoint when users submit the exploration form to predict vehicle count without a specific type.
-- Frontend request `/count/<vehicle_type>` endpoint when users submit the exploration form to predict vehicle count with a type specified.
-- Frontend request `/flow` endpoint when users submit the exploration form to predict traffic flow.
-- Frontend request `/density` endpoint when users submit the exploration form to predict the density of the traffic.
+## API Calls
+- `/count`
+- `/count/<vehicle_type>`
+- `/density`
+- `/flow`
 
 
