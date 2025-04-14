@@ -8,7 +8,7 @@ To find and identify functional error and integration problems in the implementa
 - `/density` Predicts traffic flow on the road: tests for return data structure and error handling
 - `/desc/*` Obtain the data from the database and process for descriptive statistics: tests for return data structure. 
 
-## Web UI:
+## Web UI
 - Verify that the Chart visualization is rendered and that the data is correctly fetched.
 - Verify that all choices for the API exploration form are correct
     - Option for vehicle type
