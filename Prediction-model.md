@@ -17,3 +17,6 @@ Every model take 2 value as a parameter
 |-|-|
 |time| Time in the day every 30 minute from 0:00 - 23.30 calculate by hour + (minute / 60)|
 |Weather| Integer value that map to weather condition range from 0-3|
+
+# Model construction
+Model are construct and train by (Python notebook)[]
