@@ -5,7 +5,6 @@ To find and identify functional errors and integration problems in the implement
 ## API Endpoints:
 - `/count`,`/count/<vehicle_type>` Predict the number of vehicles on the road: tests for return data structure and error handling
 - `/flow` Predicts traffic flow on the road: tests for return data structure and error handling
-- `/density` Predicts traffic flow on the road: tests for return data structure and error handling
 - `/desc/*` Obtain the data from the database and process for descriptive statistics: tests for return data structure. 
 
 ## Web UI
@@ -57,8 +56,6 @@ To find and identify functional errors and integration problems in the implement
 - request `/count/<vehicle_type>` endpoint
    - [API_Count_05](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.r147h68bb2uj) - All Attributes Validr
    - [API_Count_06](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.y76ndprkooqq) - Invalid VehicleType
-- request `/density` endpoint
-   - [API_Density_01](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.mmwwllw2m6z4) - All Attributes Valid
 - request `/flow` endpoint
    - [API_Flow_01](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.z2x25xrmvm35) - All Attributes Valid
 
