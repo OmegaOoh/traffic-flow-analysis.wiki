@@ -1,5 +1,5 @@
 # Objective
-To find and identify functional error and integration problems in the implementation of the API endpoint, function, and UI Component. The test is to ensure the functional requirements of the application are satisfied by the applications.
+To find and identify functional errors and integration problems in the implementation of the API endpoint, function, and UI Component. The test is to ensure the functional requirements of the application are satisfied by the application.
 
 # Scope of Testing
 ## API Endpoints:
@@ -15,6 +15,9 @@ To find and identify functional error and integration problems in the implementa
     - Option for time
     - Option for Weather Condition
 - Verify that the frontend can call the Backend server correctly 
+
+## Unit Testing
+- Unit Test implemented to verify correctness of individual functions on both frontend and backend, of which focus on internal logic.
 
 ## Frontend Pre-processing Logic:
 - Verify that the frontend can generate the time option correctly
