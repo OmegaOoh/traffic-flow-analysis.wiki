@@ -1,5 +1,5 @@
 # Prediction model
-This application consist of 5 prediction model
+This application consists of 5 prediction models
 |model|Error(MSE)|
 |-|-|
 |Number of car prediction model| ~ 14.05|
@@ -9,14 +9,14 @@ This application consist of 5 prediction model
 |Traffic flow prediction model| ~ 34.62|
 
 # Selected algorithms
-Every model is using Gated Recurrent Unit algorithms to construct and train prediction model. Since traffic flow and number of car are highly depend on time of the day, therefore GRU algorithms that predict value from the pattern of the data in time-series are fit with the purpose of this application
+Every model uses Gated Recurrent Unit algorithms to construct and train a prediction model. Since traffic flow and the number of cars are highly dependent on the time of day, GRU algorithms that predict values from the pattern of the data in time-series are fit for the purpose of this application
 
 # Parameter
-Every model take 2 value as a parameter
+Every model takes 2 values as a parameter
 |Parameter|Description|
 |-|-|
-|time| Time in the day every 30 minute from 0:00 - 23.30 calculate by hour + (minute / 60)|
-|Weather| Integer value that map to weather condition range from 0-3|
+|time| Time in the day every 30 minutes from 0:00 - 23.30 calculated by hour + (minute / 60)|
+|Weather| An Integer value that maps to the weather condition range from 0-3|
 
 # Model construction
-Model are construct and train by [Python notebook](../tree/main/notebook/model_construction)
+Models are constructed and trained by PyTorch using IPYNB, which can be found in `notebook.zip` in [the repository root directory](../../)
