@@ -19,4 +19,4 @@ Every model take 2 value as a parameter
 |Weather| Integer value that map to weather condition range from 0-3|
 
 # Model construction
-Model are construct and train by (Python notebook)[]
+Model are construct and train by [Python notebook]()
