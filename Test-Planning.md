@@ -65,6 +65,6 @@ To find and identify functional errors and integration problems in the implement
 - request `/desc/vehicle` endpoint
     - [API_Desc_Weather](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.cftfoqka79hb)
 
-## [Unit Tests] (https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.9xw7q7ns9ob)
+## [Unit Tests](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.9xw7q7ns9ob)
 
 
