@@ -1,5 +1,5 @@
 # Objective
-To find and identify functional errors and integration problems in the implementation of the API endpoint, function, and UI Component. The test is to ensure the functional requirements of the application are satisfied by the application.
+The test is to find and identify functional errors in the implementation of the API endpoint, function, and UI Component. It is to ensure that the application satisfies its functional requirements.
 
 # Scope of Testing
 ## API Endpoints:
