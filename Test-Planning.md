@@ -59,11 +59,20 @@ The test is to find and identify functional errors in the implementation of the 
 - request `/flow` endpoint
    - [API_Flow_01](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.z2x25xrmvm35) - All Attributes Valid
 - request `/desc/vehicle` endpoint
-    - [API_Desc_Vehicle](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.tl0mah7mvq2h)
+    - [API_Desc_Vehicle_01](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.tl0mah7mvq2h) - Call `/desc/vehicle`
+    - [API_Desc_Vehicle_02](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.r88wihfms14) - Call `/desc/vehicle?day_of_week=1`
+    - [API_Desc_Vehicle_03](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.k2n78iho0h1v) - Call `/desc/vehicle?day_of_week=7`
+    - [API_Desc_Vehicle_04](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.hc76ovfccoe9) - Call `/desc/vehicle?day_of_week=0`
+    - [API_Desc_Vehicle_05](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.ihppkxexau05) - Call `/desc/vehicle?day_of_week=8`
 - request `/desc/flow` endpoint
-    - [API_Desc_Flow](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.479n4purot64)
+    - [API_Desc_Flow_01](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.479n4purot64) - Call `/desc/flow`
+    - [API_Desc_Flow_02](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.6xoqy9yb44tx) - Call `/desc/flow?day_of_week=1`
+    - [API_Desc_Flow_03](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.oly1z2odh7a3) - Call `/desc/flow?day_of_week=7`
+    - [API_Desc_Flow_04](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.tc0iux1nflbk) - Call `/desc/flow?day_of_week=0`
+    - [API_Desc_Flow_05](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.rwc5f56l8nrf) - Call `/desc/flow?day_of_week=8`
+    
 - request `/desc/weather` endpoint
-    - [API_Desc_Weather](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.cftfoqka79hb)
+    - [API_Desc_Weather_](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.cftfoqka79hb)
 
 ## [Unit Tests](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.9xw7q7ns9ob)
 
