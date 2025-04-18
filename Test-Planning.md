@@ -60,9 +60,9 @@ The test is to find and identify functional errors in the implementation of the 
    - [API_Flow_01](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.z2x25xrmvm35) - All Attributes Valid
 - request `/desc/vehicle` endpoint
     - [API_Desc_Vehicle](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.tl0mah7mvq2h)
-- request `/desc/vehicle` endpoint
+- request `/desc/flow` endpoint
     - [API_Desc_Flow](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.479n4purot64)
-- request `/desc/vehicle` endpoint
+- request `/desc/weather` endpoint
     - [API_Desc_Weather](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.cftfoqka79hb)
 
 ## [Unit Tests](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.9xw7q7ns9ob)
