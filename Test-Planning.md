@@ -72,7 +72,7 @@ The test is to find and identify functional errors in the implementation of the 
     - [API_Desc_Flow_05](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.rwc5f56l8nrf) - Call `/desc/flow?day_of_week=8`
     
 - request `/desc/weather` endpoint
-    - [API_Desc_Weather_](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.cftfoqka79hb)
+    - [API_Desc_Weather](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.cftfoqka79hb) - Call `/desc/flow`
 
 ## [Unit Tests](https://docs.google.com/document/d/17WPjNUxA1eznaQhPG70QD-GeqX_x-CL42t37b3b-EmQ/edit?tab=t.9xw7q7ns9ob)
 
