@@ -28,8 +28,8 @@ Both data are collected within 1 minute after the image got captured and process
 ## Main features
 ### API to be provided to users
 - Predict Number of vehicles on the road at specific periods and weather condition
-- Predict the Number of each type of vehicle on the road at a specific period and weather condition
-- Traffic flow and vehivle at specific time (Future) base on time and weather condition
+- Predict the Number of each type of vehicles on the road at a specific period and weather condition
+- Traffic flow and vehicle at specific time (Future) base on time and weather condition
 - Descriptive Statistic of data used for model training (Flow, Weather, Vehicle Count)
 
 ### Web UI
