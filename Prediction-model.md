@@ -19,4 +19,4 @@ Every model takes 2 values as a parameter
 |Weather| An Integer value that maps to the weather condition range from 0-3|
 
 # Model construction
-Models are constructed and trained by PyTorch using IPYNB, which can be found in `notebook.zip` in [the repository root directory](../../)
+Models are constructed and trained by PyTorch using IPYNB, which can be found in `notebook.zip` in [the repository root directory](../)
